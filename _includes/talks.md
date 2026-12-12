@@ -5,6 +5,8 @@ permalink: /talks/
 sectionid: talks
 ---
 
+* [Interactive Tools for Reliable Omics Visualization](https://go.wisc.edu/9464wb). WID Seminar. December 2026.
+* [User-Friendly and Efficient Synthetic Null Generation in Spatial Omics Studies](https://go.wisc.edu/rq10el). CMStatistics. December 2026.
 * [Interactive and Interpretable Omics Analysis](https://go.wisc.edu/669t74). UW Madison Statistics Department Lightning Talks. September 2026.
 * [New Diagnostics for Biological Dimensionality Reduction](https://go.wisc.edu/787no0). ML4MI. August 2026.
 * [Interactive Tools for Reliable Omics Visualization](https://go.wisc.edu/9464wb). EcoSta. August 2026.
